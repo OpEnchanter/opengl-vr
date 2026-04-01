@@ -1,0 +1,6 @@
+[
+{
+  "directory": "C:\\Users\\openc\\Documents\\GitHub\\opengl-project",
+  "arguments": ["C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.50.35710\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MD", "/O2", "/DGLFW_INCLUDE_NONE", "/EHsc", "/IC:\\Users\\openc\\AppData\\Local\\.xmake\\packages\\g\\glfw\\3.4\\d59f6dd71e7647cc95d2c1d35e51a39a\\include", "/IC:\\Users\\openc\\AppData\\Local\\.xmake\\packages\\g\\glad\\v0.1.36\\728361337c5c4347a2bbe35cbbe1c092\\include", "/IC:\\Users\\openc\\AppData\\Local\\.xmake\\packages\\g\\glm\\1.0.3\\be4858b18f1c4ec49107db1df2647382\\include", "/DNDEBUG", "/Fobuild\\.objs\\opengl-project\\windows\\x64\\release\\src\\main.cpp.obj", "src\\main.cpp"],
+  "file": "src\\main.cpp"
+}]
